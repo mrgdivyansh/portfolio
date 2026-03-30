@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Divyansh Gupta | AI/ML Engineer & Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>"
+    />
+  </head>
+  <body>
+    <canvas id="binary-rain"></canvas>
+    <!-- Loading Screen -->
+    <div id="loader">
+      <div class="loader-content">
+        <div class="loader-logo">DG</div>
+        <div class="loader-bar">
+          <div class="loader-progress"></div>
+        </div>
+        <p>Loading Portfolio...</p>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <i class="fas fa-rocket"></i>
+          <span>DG</span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="nav-theme-toggle" id="themeToggle">
+          <i class="fas fa-sun"></i>
+        </button>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <!-- Particle Background -->
+      <div id="particles"></div>
+
+      <div class="hero-content">
+        <!-- Left: Text Content -->
+        <div class="hero-text">
+          <div class="hero-badge">
+            <i class="fas fa-crown"></i>
+            <span>Final Year B.Tech CSE</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Divyansh Gupta</span>
+          </h1>
+
+          <p class="hero-desc typing-text">
+            Motivated B.Tech student with hands-on experience in building 5+
+            real-world projects in
+            <strong>Python</strong>, <strong>Web Development</strong>, and
+            <strong>Data Analytics</strong>.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fas fa-eye"></i>
+              View Projects
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fas fa-paper-plane"></i>
+              Contact Me
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h3 class="stat-number">5</h3>
+              <span>+ Projects</span>
+            </div>
+            <div class="stat-item">
+              <h3 class="stat-number">90</h3>
+              <span>% Accuracy</span>
+            </div>
+            <div class="stat-item">
+              <h3 class="stat-number">2</h3>
+              <span>x Faster</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Image (FIXED) -->
+        <div class="hero-image">
+          <div class="image-container">
+            <div class="image-ring"></div>
+            <div class="image-glow"></div>
+            <img src="images\mine1.jpeg" alt="Divyansh Gupta" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">About Me</h2>
+          <p>
+            Passionate developer creating impactful solutions with cutting-edge
+            technologies
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Final year B.Tech Computer Science student at
+              <strong>Bennett University</strong> with CGPA 7.63/10. I've built
+              5+ real-world projects including Vision Transformer models
+              achieving <strong>90% accuracy</strong>
+              in medical image classification. Experienced in Python, AI/ML,
+              Computer Vision, and Full Stack Development.
+            </p>
+            <p>
+              Secured <strong>All India Rank 18</strong> in "Fusion Friday: Brew
+              Your Code" coding competition. Passionate about solving complex
+              problems using Deep Learning, Data Science, and modern web
+              technologies.
+            </p>
+
+            <div class="about-buttons">
+              <a
+                href="mailto:guptadivyansh1704@gmail.com"
+                class="btn btn-primary"
+                >Email Me</a
+              >
+              <a href="myresume1.pdf" download="Divyansh_CV.pdf" class="btn btn-outline">Download CV</a>
+            </div>
+          </div>
+
+          <div class="about-timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4>B.Tech Computer Science</h4>
+                <span>Bennett University | 2022-2026 | CGPA: 7.63/10</span>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4>Intermediate (PCM + CS)</h4>
+                <span>Krishna International School | 92.2%</span>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4>High School</h4>
+                <span>Krishna International School | 92%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Skills & Technologies</h2>
+          <p>Technologies I'm currently working with</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-category">
+            <div class="skill-header">
+              <i class="fas fa-code"></i>
+              <h3>Languages</h3>
+            </div>
+            <div class="skill-list">
+              <span><i class="fab fa-python"></i>Python</span>
+              <span><i class="fab fa-java"></i>Java (Basics)</span>
+              <span><i class="fab fa-cuttlefish"></i>C++ (Basics)</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="skill-header">
+              <i class="fas fa-brain"></i>
+              <h3>AI/ML</h3>
+            </div>
+            <div class="skill-list">
+              <span><i class="fas fa-robot"></i>Deep Learning</span>
+              <span><i class="fas fa-eye"></i>Computer Vision</span>
+              <span><i class="fas fa-transformer"></i>Vision Transformer</span>
+              <span><i class="fas fa-language"></i>NLP</span>
+              <span><i class="fas fa-chart-line"></i>Machine Learning</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="skill-header">
+              <i class="fas fa-tools"></i>
+              <h3>Tools & Frameworks</h3>
+            </div>
+            <div class="skill-list">
+              <span><i class="fab fa-pytorch"></i>PyTorch</span>
+              <span><i class="fab fa-tensorflow"></i>TensorFlow</span>
+              <span><i class="fas fa-eye-dropper"></i>OpenCV</span>
+              <span><i class="fas fa-table"></i>Pandas</span>
+              <span><i class="fas fa-calculator"></i>NumPy</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="skill-header">
+              <i class="fas fa-laptop-code"></i>
+              <h3>Web & Database</h3>
+            </div>
+            <div class="skill-list">
+              <span>HTML/CSS/JS</span>
+              <span>Tkinter</span>
+              <span>SQLite</span>
+              <span>Matplotlib</span>
+              <span>NLTK</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Featured Projects</h2>
+          <p>Some of my best work that I'm proud of</p>
+        </div>
+
+        <div class="projects-filter">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="ai">AI/ML</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="desktop">Desktop</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Bank Management System -->
+          <div class="project-card" data-category="desktop">
+            <div class="project-image">
+              <img
+                src="image.png"
+                alt="Bank Management"
+              />
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="https://github.com/mrgdivyansh/bank-management-system" class="project-link"
+                    ><i class="fab fa-github"></i
+                  ></a>
+                  <a href="#" class="project-link"
+                    ><i class="fas fa-external-link-alt"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Bank Management System</h3>
+              <p>
+                Python-based banking system featuring Tkinter interface & SQLite
+                database. Boosted transaction processing speeds by 2x.
+              </p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>Tkinter</span>
+                <span>SQLite</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Portfolio Website -->
+          <div class="project-card" data-category="web">
+            <div class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80"
+                alt="Portfolio"
+              />
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-link"
+                    ><i class="fab fa-github"></i
+                  ></a>
+                  <a href="#" class="project-link"
+                    ><i class="fas fa-external-link-alt"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Personal Portfolio Website</h3>
+              <p>
+                Fully responsive portfolio from scratch using HTML, CSS,
+                JavaScript. Professional UI/UX design.
+              </p>
+              <div class="project-tech">
+                <span>HTML/CSS</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skin Cancer Detection -->
+          <div class="project-card" data-category="ai">
+            <div class="project-image">
+              <img
+                src="images/image1.png"
+                alt="Skin Cancer"
+              />
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-link"
+                    ><i class="fab fa-github"></i
+                  ></a>
+                  <a href="#" class="project-link"
+                    ><i class="fas fa-external-link-alt"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Skin Cancer Detection (ViT)</h3>
+              <p>
+                Vision Transformer model achieving 90% accuracy on HAM10000
+                dataset. Outperformed CNN benchmarks.
+              </p>
+              <div class="project-tech">
+                <span>PyTorch</span>
+                <span>Vision Transformer</span>
+                <span>OpenCV</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- MonkeyPox Detection -->
+          <div class="project-card" data-category="ai">
+            <div class="project-image">
+              <img
+                src="images/image.png"
+                alt="MonkeyPox"
+              />
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-link"
+                    ><i class="fab fa-github"></i
+                  ></a>
+                  <a href="#" class="project-link"
+                    ><i class="fas fa-external-link-alt"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>MonkeyPox Detection (ViT)</h3>
+              <p>
+                Automated Monkeypox detection achieving 90% accuracy using
+                Vision Transformers and preprocessing.
+              </p>
+              <div class="project-tech">
+                <span>PyTorch</span>
+                <span>Vision Transformer</span>
+                <span>Medical Imaging</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="education" class="skills">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Education & Certifications</h2>
+          <p>Academic achievements and professional certifications</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-category">
+            <div class="skill-header">
+              <i class="fas fa-graduation-cap"></i>
+              <h3>Education</h3>
+            </div>
+            <div class="skill-list">
+              <span
+                ><strong>B.Tech CSE</strong> - Bennett University (2022-2026)
+                <br />
+                CGPA: 7.63/10</span
+              >
+              <span
+                ><strong>Intermediate</strong> - Krishna Intl. School
+                (92.2%)</span
+              >
+              <span
+                ><strong>High School</strong> - Krishna Intl. School (92%)</span
+              >
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="skill-header">
+              <i class="fas fa-trophy"></i>
+              <h3>Achievements</h3>
+            </div>
+            <div class="skill-list">
+              <span
+                ><i class="fas fa-medal"></i><strong>AIR 18</strong> - Fusion
+                Friday: Brew Your Code</span
+              >
+              <span
+                ><i class="fas fa-certificate"></i>Convolutional Neural
+                Networks</span
+              >
+              <span
+                ><i class="fas fa-certificate"></i>Neural Networks & Deep
+                Learning</span
+              >
+              <span
+                ><i class="fas fa-certificate"></i>Generative AI with LLMs</span
+              >
+              <span
+                ><i class="fas fa-certificate"></i>NLP with Classification</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="about">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Get In Touch</h2>
+          <p>Let's work together to create something amazing</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <h3>Have a project in mind?</h3>
+            <p>
+              I'm always open to discussing new opportunities, answering
+              questions, or just chatting about technology.
+            </p>
+
+            <div class="contact-info">
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>guptadivyansh1704@gmail.com</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+91 7818851390</span>
+              </div>
+              <div class="contact-item">
+                <i class="fab fa-github"></i>
+                <a href="https://github.com/mrgdivyansh" target="_blank" style="color: white;"><span>mrgdivyansh</span></a>
+              </div>
+              <div class="contact-item">
+                <i class="fab fa-linkedin"></i>
+                <span>Divyansh Gupta</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form (CONTINUE FROM HERE) -->
+          <form class="contact-form">
+            <div class="form-group">
+              <input type="text" placeholder="Your Name" required />
+              <input type="email" placeholder="Your Email" required />
+            </div>
+            <div class="form-group">
+              <input type="text" placeholder="Subject" />
+            </div>
+            <div class="form-group full-width">
+              <textarea placeholder="Your Message" rows="6" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i>
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>
+          © 2024 <span class="gradient-text">Divyansh Gupta</span>. Built with
+          ❤️ for the future of tech.
+          <a href="mailto:guptadivyansh1704@gmail.com"
+            >guptadivyansh1704@gmail.com</a
+          >
+          | +91 7818851390
+        </p>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+  </body>
+</html>
